@@ -1,0 +1,9 @@
+{
+  "name": "Leave MCP Events (.NET 8)",
+  "image": "mcr.microsoft.com/devcontainers/dotnet:1-8.0-bookworm",
+  "forwardPorts": [5188],
+  "portsAttributes": {
+    "5188": { "label": "Leave MCP", "onAutoForward": "silent", "protocol": "http" }
+  },
+  "postCreateCommand": "dotnet build"
+}
